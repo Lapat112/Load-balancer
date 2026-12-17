@@ -99,3 +99,11 @@ Nginx distributes requests across the API Gateway servers sequentially using the
 
 ### History
 [History](https://github.com/Lapat112/History)
+
+## ER Diagram CareerHub
+<img width="823" height="669" alt="image" src="https://github.com/user-attachments/assets/6156d493-d9e2-4cd0-9ebb-2572e7907c17" />
+
+
+# Next Version
+
+<img width="1269" height="547" alt="image" src="https://github.com/user-attachments/assets/ba5dae30-9903-4736-acdf-b8b7e8bffad0" />
